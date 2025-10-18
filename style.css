@@ -1,0 +1,621 @@
+/* global style */
+ body {
+  font-family: "Roboto", "Noto Sans", system-ui, -apple-system, "Segoe UI",
+    "Helvetica Neue", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  background-color: #F5F5F5;
+}
+
+/* style */
+
+/*------ HEADER------ */
+
+.header {
+  background-image: url(./imgs/imgi_12_hero-bg.jpg);
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
+
+  background-color: rgba(0, 0, 0, 0.5);
+  /* black overlay with 50% opacity */
+  background-blend-mode: darken;
+  /* or try multiply for a softer effect */
+}
+
+.header .nav-link,
+.header .navbar-brand {
+  color: #fff;
+  font-size: 25px;
+  font-weight: 600;
+}
+
+.header .nav-link {
+  position: relative;
+}
+
+.header .nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 10px;
+  display: inline-block;
+  width: 0;
+  height: 2px;
+  background-color: #fff;
+  visibility: hidden;
+  transition: all 0.5s;
+  -webkit-transition: all 0.5s;
+  -moz-transition: all 0.5s;
+  -ms-transition: all 0.5s;
+  -o-transition: all 0.5s;
+}
+
+.header .nav-link:hover::after {
+  visibility: visible;
+  width: 50px;
+}
+
+.header .navbar-brand {
+  font-size: 38px;
+}
+
+.navbar-expand-lg .navbar-collapse {
+  justify-content: end;
+}
+
+.inner-list {
+  color: #000 !important;
+  font-weight: 400 !important;
+  font-size: 16px !important;
+  padding-left: 16px !important;
+}
+
+.header .inner-list * {
+  color: #000 !important;
+}
+
+.header-title h1 {
+  color: #fff;
+  font-weight: 600;
+  text-align: center;
+  margin-top: 15%;
+  font-size: 70px;
+}
+
+.header-title p {
+  color: #fff;
+  text-align: center;
+  font-weight: 600;
+  font-size: 35px;
+}
+
+/*---------- About Section--------  */
+
+.main .container {
+  background-color: #fff;
+}
+
+.title-s {
+  font-weight: 600;
+  color: #1e1e1e;
+  font-size: 1.1rem;
+}
+
+.skill .pull-right {
+  display: inline-block;
+  margin-bottom: 12px;
+}
+
+.skill .progress {
+  margin-bottom: 15px;
+}
+
+.skill span {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.about-me p.lead {
+  font-size: 24px;
+  font-weight: 400;
+  color: #4e4e4e;
+}
+
+.title-left {
+  color: #1e1e1e;
+  font-size: 2rem;
+}
+
+.about-me h5 {
+  position: relative;
+}
+
+.about-me h5::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  width: 100px;
+  height: 2px;
+  background-color: #007aff;
+}
+
+
+/*-------- Service Secttion------- */
+
+.title-a {
+  font-size: 3rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #1e1e1e;
+  margin-bottom: 0.5rem;
+}
+
+.title-box .subtitle-a {
+  color: #4e4e4e;
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+
+.service-box {
+  text-align: center;
+  background-color: #fff;
+  padding: 2.5rem 1.3rem;
+  border-radius: 1rem;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.service-box .icon-circle {
+  transition: all 500ms ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-circle {
+  padding: 10px;
+  height: 100px;
+  width: 100px;
+  font-size: 2rem;
+  border-radius: 50%;
+  line-height: 1.55;
+  margin: 0 auto;
+  text-align: center;
+  box-shadow: 0 0 0 10px #0078ff;
+}
+
+.service-box .s-title {
+  font-size: 2rem;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 0.4rem 0;
+}
+
+.service-box h2 {
+  color: #1e1e1e;
+  font-weight: 500;
+}
+
+
+.service-box .s-description {
+  color: #4e4e4e;
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+
+.service-box {
+  background-color: #fff;
+}
+
+.services-mf .service-icon .icon-circle:hover {
+  background-color: #0078ff;
+}
+
+
+/* ======= Counter Section ======= */
+.section-counter {
+  height: 100vh;
+  position: relative;
+  background-image: url("imgs/imgi_11_post-3.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  padding: 100px 0;
+  color:#fff;
+  z-index: 1;
+  margin-bottom: 180px;
+}
+
+.section-counter .overlay {
+  position: absolute;
+  inset: 0;
+  background-color: #4C9EF2;
+  opacity: 0.8;
+  z-index: -1;
+
+}
+
+.counter-box {
+  padding-top: 180px;
+  text-align: center;
+}
+
+.icon-circle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 70px;
+  /* border: 2px solid #fff; */
+  border-radius: 50%;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.icon-circle svg {
+  width: 35px;
+  height: 35px;
+}
+
+
+
+.counter {
+  font-size: 32px;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.counter-text {
+  font-size: 16px;
+    font-weight: 400;
+
+  letter-spacing: 1px;
+}
+
+
+
+
+
+
+/* ======= Portfolio Section ======= */
+.portfolio {
+  background-color: #f5f5f5;
+}
+
+.work-box {
+  margin-bottom: 30px;
+  background: #fff;
+  box-shadow: 0px 0 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.5s ease-in-out;
+}
+
+
+.work-img img {
+  border-radius: 5px 5px 0 0;
+  width: 100%;
+  height: auto;
+  display: block;
+
+}
+
+.portfolio .work-box .work-img :hover {
+  transition: transform 0.5s ease;
+  transform: scale(1.1);
+}
+
+
+.work-content {
+  padding: 15px;
+}
+
+.w-title {
+  font-size: 19px;
+  font-weight: 500;
+  color: #1e1e1e;
+}
+
+.w-more {
+  color: #4e4e4e;
+  font-size: 13px;
+}
+
+.w-ctegory {
+  font-weight: 400;
+  font-size: 13px;
+  color: #0078ff;
+}
+
+.bi-plus-circle {
+  font-size: 1.5rem;
+  color: #0078ff;
+  transition: 0.3s;
+}
+
+.bi-plus-circle:hover {
+  color: #0056b3;
+}
+
+/* Title Box */
+.title-box {
+  margin-bottom: 3rem;
+}
+
+.title-box .title-a {
+  font-size: 48px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.title-box .subtitle-a {
+  font-size: 16px;
+  font-weight: 400;
+  color: #4e4e4e;
+}
+
+.line-mf {
+  width: 50px;
+  height: 3px;
+  background-color: #0078ff;
+  margin: 15px auto;
+}
+
+/* ======= Testimonials Section ======= */
+
+.testimonials {
+  position: relative;
+  background-image: url("imgs/imgi_14_overlay-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  padding: 100px 0;
+  color: #fff;
+  z-index: 1;
+}
+
+.testimonials .overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: -1;
+}
+
+.testimonial-box {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.testimonial-box img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border: 4px solid #fff;
+}
+
+.testimonial-name {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+
+
+.testimonial-text {
+  font-size: 16px;
+  font-style: italic;
+  line-height: 1.7;
+  max-width: 600px;
+  margin: 0 auto;
+  color: #ddd;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: brightness(0) invert(1);
+}
+
+.carousel-indicators [data-bs-target] {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #fff;
+  opacity: 0.5;
+  margin: 5px;
+}
+
+.carousel-indicators .active {
+  background-color: #0078ff;
+  opacity: 1;
+}
+
+
+ /* Start Blog Section  */
+.blog-mf .title-box {
+  margin-bottom: 3rem;
+}
+
+.card-blog {
+  margin-bottom: 3rem;
+  background: #fff;
+  border: none;
+  box-shadow: 0 13px 8px -10px rgba(0, 0, 0, 0.1);
+}
+
+.card-blog .card-img img {
+  border-radius: 0.25rem 0.25rem 0 0;
+}
+
+.card-category-box {
+  position: absolute;
+  top: -16px;
+  left: 15px;
+  background: #0078ff;
+  padding: 0 15px;
+  border-radius: 4px;
+}
+
+.card-category {
+  display: inline-block;
+  color: #fff;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  padding: 2px 0;
+}
+
+.card-body {
+  position: relative;
+}
+
+.card-title a{
+  text-decoration: none;
+  color: #000;
+}
+.card-title a:hover{
+  color:#0078ff;
+}
+
+.card-title {
+  font-size: 21px;
+  font-weight: 500;
+  margin-top: 0.5rem;
+}
+
+.card-description {
+  color: #4e4e4e;
+}
+.card-footer a{
+  text-decoration: none;
+  color: #000;
+
+}
+.card-footer a :hover{
+  color:#0078ff;
+}
+
+.card-footer {
+  background: none;
+  border-top: 1px solid #eaeaea;
+  padding: 0.75rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 400;
+}
+
+.card-footer .post-author img {
+  width: 30px;
+  height: 30px;
+  margin-right: 10px;
+}
+.card-footer .post-author:hover a{
+  color:#0078ff;
+}
+
+.card-footer .author {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.post-date {
+  font-size: 0.8rem;
+  color: #4e4e4e;
+}
+
+ /* End Blog Section  */
+  /* Start last Section */
+  .last-section{
+      height: 100vh;
+  padding: 100px 0;
+  background-image: url(imgs/imgi_14_overlay-bg.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-color: #4C9EF2;
+  background-blend-mode: darken;
+
+  }
+  /* Contact Section */
+.contact-mf {
+  margin-top: 4rem;
+}
+
+.php-email-form .form-group {
+  margin-bottom: 1rem;
+}
+
+.php-email-form .form-control {
+  border-radius: 0;
+  box-shadow: none;
+  font-size: 14px;
+}
+
+.php-email-form textarea {
+  resize: vertical;
+}
+
+.button {
+  background: #0078ff;
+  border: none;
+  color: #fff;
+  padding: 10px 24px;
+  cursor: pointer;
+  border-radius: 50px;
+  transition: all 0.3s ease-in-out;
+}
+
+.button:hover {
+  background: #0056b3;
+    
+
+}
+
+
+/* Contact Info */
+.more-info .list-ico {
+  list-style: none;
+  padding-left: 0;
+  line-height: 2;
+}
+
+.more-info .list-ico span {
+  color: #0078ff;
+  margin-right: 10px;
+}
+
+.socials ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  display: flex;
+  gap: 10px;
+}
+
+.socials ul li a {
+  text-decoration: none;
+}
+
+.ico-circle {
+ height: 40px;
+    width: 40px;
+    font-size: 1.2rem;
+    border-radius: 50%;
+    line-height: 1.6;
+    margin: 0 15px 0 0;
+    box-shadow: 0 0 0 3px #0078ff;
+    transition: all 500ms 
+ease;
+  
+}
+
+.ico-circle:hover {
+  background: #0056b3;
+      height: 40px;
+    width: 40px;
+    font-size: 1.2rem;
+    border-radius: 50%;
+    line-height: 1.6;
+    margin: 0 15px 0 0;
+    box-shadow: 0 0 0 3px #0078ff;
+}
+
+  /* End last Section */
